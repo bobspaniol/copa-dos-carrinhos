@@ -1,0 +1,647 @@
+[
+  {
+    "id": "gruppo-x24",
+    "nome": "Gruppo x24",
+    "modelo": null,
+    "cor": "#F5B700",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Phimeek (mod do Re-Volt)",
+      "licenca": "não informada",
+      "url": "https://www.revoltworld.net/dl/gruppo-x24/"
+    },
+    "observacao": "Modelo existe como mod do Re-Volt (phim_gruppo24.zip); precisa converter para GLB.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "coupe-clip",
+    "nome": "Coupe Clip",
+    "modelo": null,
+    "cor": "#2B3FB8",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Não existe modelo 3D. Gerar por IA a partir de uma foto. O carrinho real não tem rodas (é chaveiro).",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 3,
+      "arrancada": 1,
+      "frente": "redonda"
+    }
+  },
+  {
+    "id": "mustang-gt-concept",
+    "nome": "Ford Mustang GT Concept",
+    "modelo": "models/mustang-gt-concept.glb",
+    "cor": "#EDE6C8",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "r34maxpro (@unitygtt34)",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/ford-mustang-gt-concept-76c468f1dcd645dd959607109ee912d8"
+    },
+    "skills": {
+      "peso": 3,
+      "estabilidade": 3,
+      "arrancada": 3,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "classic-55-nomad",
+    "nome": "Classic '55 Nomad",
+    "modelo": "models/classic-55-nomad.glb",
+    "cor": "#2FA9A6",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Free Vehicle Archive",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/1956-chevrolet-bel-air-nomad-efd82e3b0a5e415a921853c88e2a18ab"
+    },
+    "observacao": "O modelo é do Nomad 1956 (grade e lanternas diferentes do 1955). Pesado: ~92 mil faces.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 3,
+      "arrancada": 3,
+      "frente": "redonda"
+    }
+  },
+  {
+    "id": "subaru-impreza-22b",
+    "nome": "'98 Subaru Impreza 22B STi",
+    "modelo": "models/subaru-impreza-22b.glb",
+    "cor": "#1E3A8A",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Ponter",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/subaru-impreza-sti-22b-stylized-toon-f4d3ade10cad4f71beb5db56650ac53d"
+    },
+    "observacao": "Versão toon. Alternativa leve: https://sketchfab.com/3d-models/1998-subaru-impreza-22b-7ee4537d234746138df7087e5ddbc7c5 (ImperialBlue3D, CC BY).",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 3,
+      "arrancada": 4,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "terra-tracktyl",
+    "nome": "Terra-Tracktyl",
+    "modelo": null,
+    "cor": "#7A7F87",
+    "massa": 1.2,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (caminhonete de corrida com visual de dinossauro). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 2,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "cadillac-project-gtp",
+    "nome": "Cadillac Project GTP Hypercar",
+    "modelo": "models/cadillac-project-gtp.glb",
+    "cor": "#1F2937",
+    "massa": 1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "supranakamura",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/2023-2026-cadillac-v-seriesr-lmdh-hypercar-efe600b0b1694e2aae055f35db3aaeda"
+    },
+    "observacao": "O modelo é o Cadillac V-Series.R, versão de corrida do Project GTP. ~77 mil faces.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 5,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "rv-there-yet",
+    "nome": "RV There Yet",
+    "modelo": null,
+    "cor": "#3FA34D",
+    "massa": 1.3,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (carrinho anos 60 com trailer). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 5,
+      "estabilidade": 2,
+      "arrancada": 2,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "70-challenger",
+    "nome": "'70 Challenger",
+    "modelo": "models/70-challenger.glb",
+    "cor": "#F2F2EE",
+    "massa": 1.1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "lotus_overlord",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/dodge-challenger-1970-39ef96d993e74009a3d2ab4459a5923a"
+    },
+    "observacao": "~13,6 mil faces, leve.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 3,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "carbonic",
+    "nome": "Carbonic",
+    "modelo": null,
+    "cor": "#7C8C8A",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (©2014). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "chevrolet-colorado-2015",
+    "nome": "2015 Chevrolet Colorado",
+    "modelo": "models/chevrolet-colorado-2015.glb",
+    "cor": "#D7263D",
+    "massa": 1.2,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "amogusstrikesback2",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/chevrolet-colorado-z71-crew-cab-b25fc9956cd3432993d87e8531d7939d"
+    },
+    "observacao": "Base feita na China, sem marca Hot Wheels visível: provavelmente de outra marca. ~42,5 mil faces.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 2,
+      "arrancada": 3,
+      "frente": "reta"
+    },
+    "esconder": [
+      "lights_brakes_glows_Material006_0"
+    ]
+  },
+  {
+    "id": "batmobile-classic-tv",
+    "nome": "Batmóvel (série clássica de TV)",
+    "modelo": "models/batmobile-classic-tv.glb",
+    "cor": "#111111",
+    "massa": 1.1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "sam146",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/1966-batmobile-744a9b83b392454897d296c2919f1f91"
+    },
+    "observacao": "Batmóvel de 1966. ~45 mil faces.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 4,
+      "arrancada": 3,
+      "frente": "redonda"
+    }
+  },
+  {
+    "id": "madfast",
+    "nome": "Madfast",
+    "modelo": null,
+    "cor": "#3FC1C9",
+    "massa": 0.9,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Nome lido com dificuldade na base (dragster azul-turquesa). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "dimachinni-veloce",
+    "nome": "Dimachinni Veloce",
+    "modelo": null,
+    "cor": "#1E7B4F",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (©2021, HCT34). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 5,
+      "arrancada": 5,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "ram-1500-rebel",
+    "nome": "2020 Ram 1500 Rebel",
+    "modelo": "models/ram-1500-rebel.glb",
+    "cor": "#2A4DB0",
+    "massa": 1.3,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "watsonmalik459",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/2017-dodge-ram-1500-rebel-62dddb11b1b8445da5a37fff0dd88e83"
+    },
+    "observacao": "O modelo é a Ram Rebel 2017 (geração anterior à do carrinho). ~48,8 mil faces.",
+    "skills": {
+      "peso": 5,
+      "estabilidade": 2,
+      "arrancada": 3,
+      "frente": "reta"
+    },
+    "esconder": [
+      "Object_98"
+    ]
+  },
+  {
+    "id": "cockney-cab-ii",
+    "nome": "Cockney Cab II",
+    "modelo": null,
+    "cor": "#20B2AA",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (táxi londrino envenenado, CFH32). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 1,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "mx48-turbo",
+    "nome": "MX48 Turbo",
+    "modelo": null,
+    "cor": "#3B3B3B",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (©2000). Era o '4… Coupe' ilegível. Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "fast-fish",
+    "nome": "Fast Fish",
+    "modelo": null,
+    "cor": "#B22234",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (base vermelha, rodas laranja). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 3,
+      "arrancada": 4,
+      "frente": "redonda"
+    }
+  },
+  {
+    "id": "71-roadkill-gt",
+    "nome": "'71 Roadkill GT",
+    "modelo": null,
+    "cor": "#4A4A4A",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Marca Maisto, não Hot Wheels. Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 3,
+      "arrancada": 4,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "73-honda-civic-custom",
+    "nome": "'73 Honda Civic Custom",
+    "modelo": "models/73-honda-civic-custom.glb",
+    "cor": "#F07F13",
+    "massa": 0.9,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Harigovind",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/honda-civic-first-generation-9d71ea92a33c4a1e82cc589730822f63"
+    },
+    "observacao": "Modelo do Civic 1ª geração original (o carrinho é versão customizada). MUITO pesado (~539 mil faces): simplificar com gltf-transform.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 3,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "nitro-tailgater",
+    "nome": "Nitro Tailgater",
+    "modelo": null,
+    "cor": "#2F6FDB",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (©2014). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 2,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "nissan-z-proto",
+    "nome": "Nissan Z Proto",
+    "modelo": "models/nissan-z-proto.glb",
+    "cor": "#D62828",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Streetsraker",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/nissan-z-proto-c3d05ff95eb44a7a95bc1a5511846fe9"
+    },
+    "observacao": "Identificado pelo código HCT13 da base (nome ilegível); confirmar olhando o carrinho. ~10 mil faces, leve.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    },
+    "esconder": [
+      "nii-san_nii-san_0"
+    ]
+  },
+  {
+    "id": "coupe-clip-prata",
+    "nome": "Coupe Clip (prata)",
+    "modelo": null,
+    "cor": "#B8B8B8",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Segundo Coupe Clip, sem pintura. Usa o mesmo modelo do Coupe Clip azul, só muda a cor.",
+    "skills": {
+      "peso": 4,
+      "estabilidade": 3,
+      "arrancada": 1,
+      "frente": "redonda"
+    }
+  },
+  {
+    "id": "mazda-787b",
+    "nome": "Mazda 787B",
+    "modelo": "models/mazda-787b.glb",
+    "cor": "#F26B1D",
+    "massa": 1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Tyler_Dave",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/1991-mazda-787b-1b68abbc96554baf8961b4c177393574"
+    },
+    "observacao": "Carro vencedor de Le Mans 1991. ~50 mil faces.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 5,
+      "arrancada": 5,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "rockster",
+    "nome": "Rockster",
+    "modelo": "models/rockster.glb",
+    "cor": "#8A8F98",
+    "massa": 1.2,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Superfamicom",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/rockster-39efa33b8d064441b32b3861be6e457f"
+    },
+    "observacao": "Fantasia da Hot Wheels (2003, utilitário estilo Hummer). ~105 mil faces: simplificar. Cor da carroceria a confirmar.",
+    "skills": {
+      "peso": 5,
+      "estabilidade": 3,
+      "arrancada": 2,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "exotique",
+    "nome": "Exotique",
+    "modelo": "models/exotique.glb",
+    "cor": "#6A3FB5",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Willie Garnarbles",
+      "licenca": "CC BY-NC",
+      "url": "https://sketchfab.com/3d-models/hot-wheels-exotique-grn-custom-dfd578553c22429cbbae46ab3fc9c9d1"
+    },
+    "observacao": "Fantasia da Hot Wheels (FJV61). Modelo low-poly (~510 faces): simples, mas levíssimo. Licença não comercial: ok para uso pessoal. Cor da carroceria a confirmar.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "renault-sport-rs-01",
+    "nome": "Renault Sport R.S. 01",
+    "modelo": "models/renault-sport-rs-01.glb",
+    "cor": "#EDEDED",
+    "massa": 1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "DisneyCars",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/2014-renault-rs-01-d4ee89e7b6f34130a28367f8ffb25735"
+    },
+    "observacao": "Carro de corrida real (DHP01). ~27 mil faces.",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 5,
+      "arrancada": 5,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "kick-kart",
+    "nome": "Kick Kart",
+    "modelo": null,
+    "cor": "#C2185B",
+    "massa": 0.9,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (FJV63, kart). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 1,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "toond-twin-mill",
+    "nome": "Toon'd Twin Mill",
+    "modelo": "models/toond-twin-mill.glb",
+    "cor": "#2E8B3A",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Superfamicom",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/planet-hot-wheels-twin-mill-1fcff435b36b4137907a3172f45f6b63"
+    },
+    "observacao": "O carrinho é a versão Toon'd (curta e cabeçuda); o modelo é o Twin Mill normal, leve (~5,5 mil faces). Para o visual Toon'd, gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 2,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "bricking-speed",
+    "nome": "Bricking Speed",
+    "modelo": null,
+    "cor": "#D32F2F",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": null,
+    "observacao": "Fantasia da Hot Wheels (carro de blocos de montar). Sem modelo 3D; gerar por IA.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 3,
+      "arrancada": 3,
+      "frente": "reta"
+    }
+  },
+  {
+    "id": "aston-martin-vulcan",
+    "nome": "Aston Martin Vulcan",
+    "modelo": "models/aston-martin-vulcan.glb",
+    "cor": "#5A5F66",
+    "massa": 1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "VuckyZ",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/real-racing-3-2015-aston-martin-vulcan-9d789e8c83754ebe88ed4ec917152f17"
+    },
+    "observacao": "FYB46. ~21 mil faces, leve. Alternativa mais detalhada: https://sketchfab.com/3d-models/2016-aston-martin-vulcan-4b49b0cecf8d4ec3926c5eb3b57404d6 (Galaxy Car Showroom, CC BY, ~59 mil faces).",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 5,
+      "arrancada": 5,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "porsche-935",
+    "nome": "Porsche 935",
+    "modelo": "models/porsche-935.glb",
+    "cor": "#C62828",
+    "massa": 1,
+    "rotacaoY": 0,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "OUTPISTON",
+      "licenca": "CC BY-NC-SA",
+      "url": "https://sketchfab.com/3d-models/2019-porsche-935-922dc1e4a6554809a0413700e45a21fb"
+    },
+    "observacao": "O 935 moderno (2019), como o carrinho de 2021. ~44 mil faces. Licença não comercial: ok para uso pessoal.",
+    "skills": {
+      "peso": 3,
+      "estabilidade": 4,
+      "arrancada": 4,
+      "frente": "cunha"
+    }
+  },
+  {
+    "id": "honda-civic-custom",
+    "nome": "Honda Civic Custom",
+    "modelo": "models/honda-civic-custom.glb",
+    "cor": "#C62828",
+    "massa": 1,
+    "rotacaoY": 180,
+    "escalaExtra": 1,
+    "creditos": {
+      "autor": "Asadawut.Kaewma",
+      "licenca": "CC BY",
+      "url": "https://sketchfab.com/3d-models/honda-civic-sir-ii-eg-93-d17fb2ff91c4496e8d6049fa7cd6d056"
+    },
+    "observacao": "Nome lido com dificuldade na base (confirmar). O carrinho é um Civic EG de arrancada; o modelo é o Civic EG de rua, leve (~9 mil faces).",
+    "skills": {
+      "peso": 2,
+      "estabilidade": 3,
+      "arrancada": 4,
+      "frente": "redonda"
+    }
+  }
+]
